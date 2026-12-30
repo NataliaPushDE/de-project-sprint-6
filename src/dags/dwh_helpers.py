@@ -6,7 +6,7 @@ import vertica_python
 
 # --- S3 (данные из урока) ---
 AWS_ACCESS_KEY_ID = "YCAJEiyNFq4wiOe_eMCMCXmQP"
-AWS_SECRET_ACCESS_KEY = ""
+AWS_SECRET_ACCESS_KEY = "YCP1e96y4QI8OmcB4Eaf4q0nMHwhmtvGbDTgBeqS"
 S3_ENDPOINT = "https://storage.yandexcloud.net"
 S3_BUCKET = "sprint6"
 
